@@ -1,8 +1,3 @@
-export type Product = {
-  id: number;
-  nameEn: string;
-  nameAr: string;
-  price: number;
-  image: string;
-  category: string;
-};
+import type { WooProduct } from "@/services/productService";
+
+export type Product = WooProduct;

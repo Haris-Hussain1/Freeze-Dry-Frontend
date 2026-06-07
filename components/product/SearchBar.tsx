@@ -23,7 +23,7 @@ export default function SearchBar({
             ? "ابحث عن منتج"
             : "Search Product..."
         }
-        className="w-full border rounded-2xl px-5 py-4 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#FFD54A]"
+        className="w-full border border-[#e5e7eb] rounded-2xl px-5 py-4 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#d4af37]"
       />
     </div>
   );

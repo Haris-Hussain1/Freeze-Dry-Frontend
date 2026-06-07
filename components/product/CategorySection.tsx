@@ -16,7 +16,7 @@ export default function CategorySection({
 
   return (
     <section className="mb-16">
-      <h2 className="text-3xl font-bold text-[#0A1633] mb-8">
+      <h2 className="text-[48px] max-[640px]:text-3xl font-bold text-[#0f172a] mb-8">
         {title}
       </h2>
 

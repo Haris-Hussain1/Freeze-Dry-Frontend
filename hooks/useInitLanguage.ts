@@ -7,10 +7,10 @@ export const useInitLanguage = () => {
   const setLang = useLanguageStore((state) => state.setLang);
 
   useEffect(() => {
-    const savedLang = localStorage.getItem("lang") as "en" | "ar";
+    const savedLang = localStorage.getItem("lang");
 
-    if (savedLang) {
+    if (savedLang === "en" || savedLang === "ar") {
       setLang(savedLang);
     }
-  }, []);
+  }, [setLang]);
 };
