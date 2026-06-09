@@ -5,6 +5,10 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
     remotePatterns: [
+       {
+    protocol: "https",
+    hostname: "freezdry.net"
+      },
       {
         protocol: "https",
         hostname: "mediumblue-whale-186885.hostingersite.com"
